@@ -1,0 +1,11 @@
+# LaunchReach — Short Submission Note
+
+- **Number of Startups**: **30** curated Indian startups (Developer Tools: 6, B2B SaaS: 5, Fintech: 5, AI & Machine Learning: 4, Healthcare Technology: 4, Edtech: 3, Cybersecurity: 3; across Bengaluru: 19, New Delhi: 3, Mumbai: 2, Gurugram: 2, Hyderabad: 2, Chennai: 1, Pune: 1).
+- **Number of Founders**: **59** sourced startup founders stored in SQLite (`email_status: "missing"` for all 59, with explicit field-level provenance rather than guessed contacts).
+- **Data Sources**: Y Combinator company & founder directory (`ycombinator.com/companies`, `ycombinator.com/founders`), official company websites and about/team pages (e.g., `sarvam.ai`, `qure.ai`, `truefoundry.com`, `getmaxim.ai`, `kombai.com`, `composio.dev`, `hasura.io`, `clueso.io`, `devrev.ai`, `atlan.com`, `rocketlane.com`), and public directory listings verified on `2026-12-05`.
+- **Email Discovery Approach**:
+  - **Implemented in MVP**: Zero email fabrication; missing founder emails stay labeled `missing`. Outbound test sending is strictly restricted server-side to the single configured `TEST_RECIPIENT_EMAIL` (rejecting founder addresses and request overrides with `HTTP 403`), with a clearly labeled simulated mode when SMTP is unconfigured.
+  - **Production Discovery & Verification Pipeline**: First-party public team/contact page checks -> permitted B2B lookup APIs (Hunter.io / Apollo.io) -> canonical domain validation -> free DNS `MX` record checks -> deliverability verification (NeverBounce / ZeroBounce) with catch-all risk flagging.
+- **Estimated Cost per 1,000 Founders** *(Estimates at `1 USD = ₹93.00`, not actual MVP expenditure — actual spend was `₹0`)*:
+  - **Software / API Cost**: **~₹2,325 – ₹3,023 ($25.00 – $32.50)** combining Hunter.io Starter pro-rata email finding (~₹1,581 – ₹2,279 / $17.00 – $24.50) and NeverBounce pay-as-you-go verification (~₹744 / $8.00 per 1,000 emails). Free DNS `MX` checks and Hunter/Apollo free tiers (`₹0`) cover ~100 founders/month for tiny cohorts.
+  - **Manual Research Labour (Separate)**: **~₹10,000 – ₹33,200** (estimated 3–5 minutes/founder = 50–83 hours at ₹200–₹400/hr for human provenance checks and bounce/role verification).

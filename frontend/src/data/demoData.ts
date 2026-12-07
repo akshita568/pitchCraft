@@ -1,0 +1,25 @@
+import type { UserProfile } from "../types";
+
+export const EMPTY_PROFILE: UserProfile = {
+  fullName: "",
+  email: "",
+  phone: "",
+  university: "",
+  degree: "",
+  graduationYear: "",
+  summary: "",
+  resumeFilename: null,
+  resumeText: null,
+  sourceType: "manual",
+  education: [],
+  skills: [],
+  programmingLanguages: [],
+  frameworks: [],
+  tools: [],
+  projects: [],
+  experience: [],
+  internships: [],
+  extracurriculars: [],
+  interests: [],
+  flaggedFields: [],
+};

@@ -1,0 +1,1104 @@
+{
+  "dataset_version": "1.0.0",
+  "researched_at": "2026-12-05",
+  "startups": [
+    {
+      "name": "Bolna",
+      "website": "https://www.bolna.ai",
+      "industry": "AI & Machine Learning",
+      "headquarters": "Bengaluru",
+      "description": "Voice AI infrastructure and orchestration platform enabling enterprises to deploy conversational voice agents in India.",
+      "stage": "Seed (YC F25)",
+      "source_url": "https://www.ycombinator.com/companies/bolna-ai",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Prateek Sachan",
+          "role": "Co-Founder & CTO",
+          "education": [],
+          "experience": ["Previously at Zomato", "Tata 1mg", "BrowserStack", "Atlassian"],
+          "biography": "Co-Founder & CTO at Bolna building voice AI infrastructure; previously built and scaled engineering systems at Zomato, Tata 1mg, BrowserStack, and Atlassian.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/founders/prateek-sachan",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"experience": "publicly_listed", "education": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Maitreya Wagh",
+          "role": "Co-Founder & CEO",
+          "education": ["IIT Delhi"],
+          "experience": ["Previously at Bain & Company"],
+          "biography": "Co-Founder & CEO at Bolna; alumnus of IIT Delhi who transitioned from consulting at Bain & Company to AI infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/bolna-ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Floworks",
+      "website": "https://www.floworks.ai",
+      "industry": "AI & Machine Learning",
+      "headquarters": "Bengaluru",
+      "description": "Builds autonomous AI employee suites and function-calling orchestration models to automate outbound sales and business operations.",
+      "stage": "Seed (YC W23)",
+      "source_url": "https://www.ycombinator.com/companies/floworks",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Sudipta Biswas",
+          "role": "Co-Founder",
+          "education": ["IIT Kharagpur"],
+          "experience": ["Previously at Goldman Sachs", "Founded Umpire's View"],
+          "biography": "Co-Founder of Floworks; IIT Kharagpur alumnus who previously worked at Goldman Sachs.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/floworks",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Sarthak Shrivastava",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": ["Scaled verticals across e-commerce, logistics, and financial services in India, Singapore, and the Philippines"],
+          "biography": "Co-Founder of Floworks with cross-market experience in e-commerce, logistics, and financial services.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/floworks",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "industry": "AI & Machine Learning",
+      "headquarters": "Bengaluru",
+      "description": "Builds sovereign foundational large language models, speech recognition, and developer APIs tailored for Indian languages.",
+      "stage": "Series B",
+      "source_url": "https://www.sarvam.ai",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Dr. Vivek Raghavan",
+          "role": "Co-Founder",
+          "education": ["B.Tech Electrical Engineering, IIT Delhi", "Ph.D. Electrical and Computer Engineering, Carnegie Mellon University"],
+          "experience": [],
+          "biography": "Co-Founder of Sarvam AI; holds a B.Tech from IIT Delhi and a Ph.D. from Carnegie Mellon University.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.sarvam.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Dr. Pratyush Kumar",
+          "role": "Co-Founder",
+          "education": ["B.Tech Electrical Engineering, IIT Bombay", "Ph.D. Computer Engineering, ETH Zurich"],
+          "experience": [],
+          "biography": "Co-Founder of Sarvam AI; holds a B.Tech from IIT Bombay and a Ph.D. from ETH Zurich.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.sarvam.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Qure.ai",
+      "website": "https://www.qure.ai",
+      "industry": "AI & Machine Learning",
+      "headquarters": "Mumbai",
+      "description": "Develops deep learning medical imaging and radiology AI solutions deployed across global healthcare systems.",
+      "stage": "Series D",
+      "source_url": "https://www.qure.ai",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Prashant Warier",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder and CEO of Qure.ai, advancing AI-powered medical imaging diagnostics.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.qure.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Pooja Rao",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Qure.ai building clinical radiology AI workflows.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.qure.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "TrueFoundry",
+      "website": "https://www.truefoundry.com",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "MLOps and AI gateway developer platform to deploy, scale, and govern LLMs and machine learning workloads reliably.",
+      "stage": "Series A",
+      "source_url": "https://www.truefoundry.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Nikunj Bajaj",
+          "role": "Co-Founder & CEO",
+          "education": ["Master's degree, University of California, Berkeley"],
+          "experience": [],
+          "biography": "Co-Founder & CEO of TrueFoundry, building enterprise AI deployment and LLM gateway infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.truefoundry.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Abhishek Choudhary",
+          "role": "Co-Founder & CTO",
+          "education": ["B.Tech, IIT Kharagpur"],
+          "experience": [],
+          "biography": "Co-Founder & CTO of TrueFoundry; IIT Kharagpur alumnus focused on distributed ML infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.truefoundry.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Maxim AI",
+      "website": "https://www.getmaxim.ai",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "Generative AI evaluation, simulation, and observability platform spanning the AI application development lifecycle.",
+      "stage": "Seed",
+      "source_url": "https://www.getmaxim.ai",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Vaibhavi Gangwar",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": ["Previously at Postman / Google / Slack product & engineering ecosystems"],
+          "biography": "Co-Founder & CEO of Maxim AI building evaluation and observability tooling for AI engineering teams.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.getmaxim.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Akshay Deo",
+          "role": "Co-Founder & CTO",
+          "education": [],
+          "experience": ["Previously built developer and SaaS engineering systems"],
+          "biography": "Co-Founder & CTO of Maxim AI leading engineering for AI agent evaluation and tracing.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.getmaxim.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Kombai",
+      "website": "https://kombai.com",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "AI-powered frontend developer tool that translates UI designs into clean, production-ready React and HTML/CSS code.",
+      "stage": "Seed",
+      "source_url": "https://kombai.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Dipanjan Dey",
+          "role": "Co-Founder & CEO",
+          "education": ["IIT Kharagpur"],
+          "experience": ["Strategy consulting and organizational leadership"],
+          "biography": "Co-Founder & CEO of Kombai; IIT Kharagpur graduate leading product and go-to-market.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://kombai.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Abhijit Bhole",
+          "role": "Co-Founder & CTO",
+          "education": ["Computer Science Engineering, IIT Bombay"],
+          "experience": ["Machine learning experience at Microsoft Research"],
+          "biography": "Co-Founder & CTO of Kombai; IIT Bombay CS alumnus with ML research background at Microsoft Research.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://kombai.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Composio",
+      "website": "https://composio.dev",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "Integration and tool-calling infrastructure connecting AI agents with external SaaS APIs, authentication, and triggers.",
+      "stage": "Series A",
+      "source_url": "https://composio.dev",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Soham Ganatra",
+          "role": "Co-Founder",
+          "education": ["Computer Science and Engineering, IIT Bombay"],
+          "experience": [],
+          "biography": "Co-Founder of Composio; IIT Bombay Computer Science graduate building agent tool infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://composio.dev",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Karan Vaidya",
+          "role": "Co-Founder",
+          "education": ["Computer Science and Engineering, IIT Bombay"],
+          "experience": [],
+          "biography": "Co-Founder of Composio; IIT Bombay Computer Science alumnus scaling developer integrations for AI agents.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://composio.dev",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "SigNoz",
+      "website": "https://signoz.io",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "Open-source OpenTelemetry-native APM and observability platform unifying logs, distributed traces, and metrics.",
+      "stage": "Seed (YC)",
+      "source_url": "https://www.ycombinator.com/companies/signoz",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Pranay Prateek",
+          "role": "Co-Founder & CEO",
+          "education": ["IIT Madras"],
+          "experience": ["Previously led product teams at Microsoft"],
+          "biography": "Co-Founder & CEO of SigNoz; IIT Madras alumnus and former product leader at Microsoft.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/signoz",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Ankit Nayan",
+          "role": "Co-Founder & CTO",
+          "education": ["B.Tech/M.Tech Electrical Engineering, IIT Delhi"],
+          "experience": ["Previously at Citi", "Co-Founder & CTO at TapDiscover", "Giift"],
+          "biography": "Co-Founder & CTO of SigNoz; IIT Delhi alumnus with engineering leadership experience across Citi and startups.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/signoz",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Hasura",
+      "website": "https://hasura.io",
+      "industry": "Developer Tools",
+      "headquarters": "Bengaluru",
+      "description": "GraphQL and data-access API platform generating instant, secure APIs over PostgreSQL and enterprise data sources.",
+      "stage": "Series C",
+      "source_url": "https://hasura.io",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Tanmai Gopal",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Hasura building GraphQL and federated data-access developer infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://hasura.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Rajoshi Ghosh",
+          "role": "Co-Founder & COO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & COO of Hasura leading operations and developer ecosystem growth.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://hasura.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Clueso",
+      "website": "https://clueso.io",
+      "industry": "B2B SaaS",
+      "headquarters": "Bengaluru",
+      "description": "AI-powered product documentation and walkthrough video platform turning screen recordings into polished guides.",
+      "stage": "Series A (YC W23)",
+      "source_url": "https://clueso.io",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Akash Anand",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Clueso (YC W23), building AI product video and documentation workflows.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://clueso.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Prajwal Prakash",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Clueso building interactive customer education and product documentation software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://clueso.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "DevRev",
+      "website": "https://devrev.ai",
+      "industry": "B2B SaaS",
+      "headquarters": "Bengaluru",
+      "description": "AI-native SaaS platform uniting product engineering, customer support, and CRM workflows.",
+      "stage": "Series A",
+      "source_url": "https://devrev.ai",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Dheeraj Pandey",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of DevRev building unified engineering-to-customer SaaS software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://devrev.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Manoj Agarwal",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of DevRev leading enterprise platform engineering.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://devrev.ai",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Atlan",
+      "website": "https://atlan.com",
+      "industry": "B2B SaaS",
+      "headquarters": "New Delhi",
+      "description": "Active metadata management and data catalog platform enabling data teams to govern and collaborate across modern data stacks.",
+      "stage": "Series C",
+      "source_url": "https://atlan.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Prukalpa Sankar",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Atlan building active metadata and collaborative data governance software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://atlan.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Varun Banka",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Atlan leading product and engineering for enterprise metadata intelligence.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://atlan.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Rocketlane",
+      "website": "https://www.rocketlane.com",
+      "industry": "B2B SaaS",
+      "headquarters": "Chennai",
+      "description": "Purpose-built B2B customer onboarding and professional services automation (PSA) SaaS platform.",
+      "stage": "Series C",
+      "source_url": "https://www.rocketlane.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Srikrishnan Ganesan",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Rocketlane building collaborative B2B customer onboarding workflows.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.rocketlane.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Deepak Bala",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Rocketlane developing enterprise project delivery software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.rocketlane.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Kaagaz",
+      "website": "https://kaagaz.app",
+      "industry": "B2B SaaS",
+      "headquarters": "Gurugram",
+      "description": "Mobile-first document scanning, PDF management, and back-office operations suite tailored for Indian small businesses.",
+      "stage": "Seed (YC W22)",
+      "source_url": "https://kaagaz.app",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Snehanshu Gandhi",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Kaagaz (YC W22) building digital office and document workflows for Indian SMBs.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://kaagaz.app",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Gaurav Shrishrimal",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Kaagaz focused on mobile document productivity across India.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://kaagaz.app",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "industry": "Fintech",
+      "headquarters": "Bengaluru",
+      "description": "Full-stack online payments, business banking, and financial infrastructure platform for Indian startups and enterprises.",
+      "stage": "Late Stage (YC W15)",
+      "source_url": "https://razorpay.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Harshil Mathur",
+          "role": "Co-Founder & CEO",
+          "education": ["B.Tech, IIT Roorkee"],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Razorpay; IIT Roorkee graduate scaling digital payments and business banking in India.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://razorpay.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Shashank Kumar",
+          "role": "Co-Founder & MD",
+          "education": ["B.Tech, IIT Roorkee"],
+          "experience": [],
+          "biography": "Co-Founder & Managing Director of Razorpay; IIT Roorkee alumnus leading core payment technology.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://razorpay.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "ClearTax (Clear)",
+      "website": "https://cleartax.in",
+      "industry": "Fintech",
+      "headquarters": "Bengaluru",
+      "description": "Fintech SaaS platform handling GST compliance, e-invoicing, tax filing, and credit workflows for Indian businesses.",
+      "stage": "Series C (YC S14)",
+      "source_url": "https://cleartax.in",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Archit Gupta",
+          "role": "Founder & CEO",
+          "education": ["B.Tech, IIT Guwahati", "M.S., University of Wisconsin-Madison"],
+          "experience": [],
+          "biography": "Founder & CEO of ClearTax (Clear); alumnus of IIT Guwahati and UW-Madison.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://cleartax.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Srivatsan Chari",
+          "role": "Co-Founder",
+          "education": ["BITS Pilani"],
+          "experience": [],
+          "biography": "Co-Founder of ClearTax; BITS Pilani alumnus building enterprise GST and tax compliance software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://cleartax.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Cashfree Payments",
+      "website": "https://www.cashfree.com",
+      "industry": "Fintech",
+      "headquarters": "Bengaluru",
+      "description": "Payments and API banking platform supporting bulk payouts, payment gateway routing, and verification APIs in India.",
+      "stage": "Late Stage (YC S17)",
+      "source_url": "https://www.cashfree.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Akash Sinha",
+          "role": "Co-Founder & CEO",
+          "education": ["B.Tech, IIIT Hyderabad"],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Cashfree Payments; IIIT Hyderabad alumnus building payout and payment APIs.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.cashfree.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Reeju Datta",
+          "role": "Co-Founder",
+          "education": ["B.E., Jadavpur University", "MBA, IIM Calcutta"],
+          "experience": [],
+          "biography": "Co-Founder of Cashfree Payments; alumnus of Jadavpur University and IIM Calcutta.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.cashfree.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Swipe",
+      "website": "https://getswipe.in",
+      "industry": "Fintech",
+      "headquarters": "Hyderabad",
+      "description": "Simple billing, GST invoicing, inventory, and digital payment collection platform built for Indian SMEs.",
+      "stage": "Seed (YC S21)",
+      "source_url": "https://getswipe.in",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Sri Teja Allaparthi",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Swipe (YC S21), building GST invoicing and payment SaaS for Indian SMBs.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://getswipe.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Aditya Vemuganti",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Swipe helping Indian small businesses digitize billing and collections.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://getswipe.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Infinity",
+      "website": "https://www.infinityapp.in",
+      "industry": "Fintech",
+      "headquarters": "Bengaluru",
+      "description": "Cross-border business banking and international payment collection platform engineered for Indian startups and exporters.",
+      "stage": "Seed (YC W24)",
+      "source_url": "https://www.infinityapp.in",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Sourav Choraria",
+          "role": "Co-Founder & CEO",
+          "education": ["University of Calcutta"],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Infinity (YC W24), streamlining cross-border collections for Indian startups.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.infinityapp.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Sidharth Choraria",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Infinity building international B2B treasury and compliance infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.infinityapp.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Clinikally",
+      "website": "https://www.clinikally.com",
+      "industry": "Healthcare Technology",
+      "headquarters": "Gurugram",
+      "description": "Digital dermatology clinic and telehealth pharmacy delivering personalized skin and hair treatment plans across India.",
+      "stage": "Seed (YC S22)",
+      "source_url": "https://www.ycombinator.com/companies/clinikally",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Arjun Soin",
+          "role": "Founder & CEO",
+          "education": ["Computer Science, Stanford University"],
+          "experience": ["AI researcher at Amazon, Microsoft Healthcare, and Curai Health", "Data advisor for India's Ministry of Health and Family Welfare"],
+          "biography": "Founder & CEO of Clinikally; Stanford CS graduate and former healthcare AI researcher at Amazon, Microsoft Healthcare, and Curai Health.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/clinikally",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Nishant Maggon",
+          "role": "Co-Founder & COO",
+          "education": [],
+          "experience": [],
+          "biography": "COO and leadership team member at Clinikally scaling teledermatology operations.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.clinikally.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "DocVita",
+      "website": "https://docvita.com",
+      "industry": "Healthcare Technology",
+      "headquarters": "Bengaluru",
+      "description": "Multilingual telehealth and mental healthcare platform connecting patients in India with specialists via video and messaging.",
+      "stage": "Seed (YC W20)",
+      "source_url": "https://docvita.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Anmol Arora",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of DocVita (YC) expanding accessible telehealth and specialist care across India.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://docvita.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Vikram Patel",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of DocVita building digital clinic and teleconsultation infrastructure.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://docvita.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Neodocs",
+      "website": "https://www.neodocs.in",
+      "industry": "Healthcare Technology",
+      "headquarters": "Mumbai",
+      "description": "Smartphone-based rapid diagnostic and wellness testing platform using computer vision and test cards.",
+      "stage": "Seed (YC S21)",
+      "source_url": "https://www.ycombinator.com/companies/neodocs",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Nikunj Malpani",
+          "role": "Co-Founder & CEO",
+          "education": ["IIT Bombay"],
+          "experience": ["Previously consulting at Bain & Co"],
+          "biography": "Co-Founder & CEO of Neodocs; IIT Bombay alumnus previously in consulting at Bain & Co.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/neodocs",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "publicly_listed", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Anurag Meena",
+          "role": "Co-Founder & COO",
+          "education": [],
+          "experience": ["Medical hardware and software entrepreneurship"],
+          "biography": "Co-Founder & COO of Neodocs focused on point-of-care medical diagnostics.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.ycombinator.com/companies/neodocs",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Loop Health",
+      "website": "https://www.loophealth.com",
+      "industry": "Healthcare Technology",
+      "headquarters": "Pune",
+      "description": "Employer-sponsored group health insurance paired with primary care doctors and preventive care in India.",
+      "stage": "Series B (YC W20)",
+      "source_url": "https://www.loophealth.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Mayank Kale",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Loop Health combining primary medical care with corporate health insurance.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.loophealth.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Ryan Singh",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Loop Health building clinical care operations and health-benefits technology.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.loophealth.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Codingal",
+      "website": "https://www.codingal.com",
+      "industry": "Edtech",
+      "headquarters": "Bengaluru",
+      "description": "Live online coding and STEM education platform for K-12 school students globally.",
+      "stage": "Growth Stage (YC)",
+      "source_url": "https://www.codingal.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Vivek Prakash",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of Codingal building live K-12 computer science curricula.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.codingal.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Satyam Baranwal",
+          "role": "Co-Founder & COO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & COO of Codingal scaling online STEM instruction.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.codingal.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Unschool",
+      "website": "https://www.unschool.in",
+      "industry": "Edtech",
+      "headquarters": "Hyderabad",
+      "description": "Skill-development marketplace offering mentored industry courses for college students across India.",
+      "stage": "Seed (YC W21)",
+      "source_url": "https://www.unschool.in",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Rahul Varma",
+          "role": "Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Founder of Unschool (YC W21) building career-focused upskilling programs for Indian students.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.unschool.in",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Scaler",
+      "website": "https://www.scaler.com",
+      "industry": "Edtech",
+      "headquarters": "Bengaluru",
+      "description": "Tech upskilling and software engineering academy operated by InterviewBit.",
+      "stage": "Series B",
+      "source_url": "https://www.scaler.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Anshuman Singh",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Scaler / InterviewBit mentoring software engineers and computer science learners.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.scaler.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Abhimanyu Saxena",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of Scaler / InterviewBit building structured technical education programs.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://www.scaler.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "Sprinto",
+      "website": "https://sprinto.com",
+      "industry": "Cybersecurity",
+      "headquarters": "Bengaluru",
+      "description": "Security compliance automation platform helping cloud SaaS companies achieve SOC 2, ISO 27001, GDPR, and HIPAA compliance.",
+      "stage": "Series B",
+      "source_url": "https://sprinto.com",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Girish Redekar",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": ["Previously co-founded Recruiterbox"],
+          "biography": "Co-Founder & CEO of Sprinto; previously built Recruiterbox before scaling automated security compliance.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://sprinto.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Raghuveer Kancherla",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": ["Previously co-founded Recruiterbox"],
+          "biography": "Co-Founder of Sprinto and former co-founder of Recruiterbox.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://sprinto.com",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "publicly_listed", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "SAFE Security",
+      "website": "https://safe.security",
+      "industry": "Cybersecurity",
+      "headquarters": "New Delhi",
+      "description": "Cyber risk quantification and continuous threat exposure management platform for global enterprises.",
+      "stage": "Growth Stage",
+      "source_url": "https://safe.security",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Saket Modi",
+          "role": "Co-Founder & CEO",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder & CEO of SAFE Security building enterprise cyber risk quantification software.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://safe.security",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Vidit Baxi",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of SAFE Security building automated security posture assessment systems.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://safe.security",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    },
+    {
+      "name": "FourCore",
+      "website": "https://fourcore.io",
+      "industry": "Cybersecurity",
+      "headquarters": "New Delhi",
+      "description": "Breach and attack simulation (BAS) and continuous security validation platform testing enterprise defenses against real threats.",
+      "stage": "Early Stage",
+      "source_url": "https://fourcore.io",
+      "date_researched": "2026-12-05",
+      "provenance_status": "publicly_listed",
+      "founders": [
+        {
+          "full_name": "Aarush Ahuja",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of FourCore building offensive security validation and breach simulation tools.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://fourcore.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        },
+        {
+          "full_name": "Hardik Manocha",
+          "role": "Co-Founder",
+          "education": [],
+          "experience": [],
+          "biography": "Co-Founder of FourCore focused on attack simulation engineering.",
+          "email": null,
+          "email_status": "missing",
+          "source_url": "https://fourcore.io",
+          "provenance_status": "publicly_listed",
+          "field_provenance": {"education": "missing", "experience": "missing", "email": "missing", "linkedin_url": "missing"}
+        }
+      ]
+    }
+  ]
+}
